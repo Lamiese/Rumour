@@ -81,7 +81,7 @@
       btn.setAttribute("data-item-id", id);
       btn.setAttribute("data-item-name", prod.name + " " + state.length + '" (' + R.groups[state.group] + ")");
       btn.setAttribute("data-item-price", JSON.stringify(p));
-      btn.setAttribute("data-item-description", prod.pack + ". Pre-order.");
+      btn.setAttribute("data-item-description", prod.pack + ". Pre-order, delivery usually 1 to 2 weeks.");
       btn.setAttribute("data-item-custom1-value", state.shade);
       btn.setAttribute("data-item-quantity", state.qty);
       btn.setAttribute("data-item-image", photos.length ? location.origin + "/" + photos[0] : location.origin + "/images/logo.png");
