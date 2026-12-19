@@ -187,5 +187,14 @@
    "usd": 265
   },
   "url": "/products.json"
+ },
+ {
+  "id": "checkout-test",
+  "price": {
+   "aed": 5,
+   "gbp": 1,
+   "usd": 1.5
+  },
+  "url": "/products.json"
  }
 ]
