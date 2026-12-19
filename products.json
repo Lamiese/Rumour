@@ -27,6 +27,60 @@
   "url": "/products.json"
  },
  {
+  "id": "genius-weft-16-dark",
+  "price": {
+   "aed": 765,
+   "gbp": 155,
+   "usd": 210
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-16-mix",
+  "price": {
+   "aed": 815,
+   "gbp": 165,
+   "usd": 220
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-16-special",
+  "price": {
+   "aed": 865,
+   "gbp": 175,
+   "usd": 235
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-18-dark",
+  "price": {
+   "aed": 815,
+   "gbp": 165,
+   "usd": 220
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-18-mix",
+  "price": {
+   "aed": 865,
+   "gbp": 175,
+   "usd": 235
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-18-special",
+  "price": {
+   "aed": 915,
+   "gbp": 185,
+   "usd": 250
+  },
+  "url": "/products.json"
+ },
+ {
   "id": "genius-weft-20-dark",
   "price": {
    "aed": 865,
@@ -131,33 +185,6 @@
    "aed": 965,
    "gbp": 195,
    "usd": 265
-  },
-  "url": "/products.json"
- },
- {
-  "id": "clip-ins-20-dark",
-  "price": {
-   "aed": 1299,
-   "gbp": 265,
-   "usd": 355
-  },
-  "url": "/products.json"
- },
- {
-  "id": "clip-ins-20-mix",
-  "price": {
-   "aed": 1299,
-   "gbp": 265,
-   "usd": 355
-  },
-  "url": "/products.json"
- },
- {
-  "id": "clip-ins-20-special",
-  "price": {
-   "aed": 1299,
-   "gbp": 265,
-   "usd": 355
   },
   "url": "/products.json"
  }

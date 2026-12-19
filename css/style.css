@@ -253,3 +253,9 @@ footer .logo-img{height:20px;margin:0 auto 14px;}
 @media (max-width:860px){.festive-feature{grid-template-columns:1fr;gap:40px;text-align:center}.festive-copy p{margin-left:auto;margin-right:auto}.festive-copy .btn-row{justify-content:center}.festive-copy::before{margin-left:auto;margin-right:auto}}
 .hey{font-family:'Prata',serif;font-style:italic;color:var(--pink);font-size:clamp(1.15rem,2vw,1.45rem);margin-bottom:14px;}
 .preorder-banner{max-width:1180px;margin:0 auto 40px;background:var(--blush);border-left:3px solid var(--pink);border-radius:12px;padding:18px 24px;font-size:.92rem;line-height:1.6;color:var(--ink);}
+.opt small{font-size:.72em;opacity:.65;margin-left:4px;font-weight:500}
+.stack-shades{text-align:center;margin-top:8px;font-size:.82rem;color:var(--ink-soft);}
+.stack-shades a{color:var(--pink);font-weight:600;margin:0 4px;text-decoration:none;}
+.stack-shades a+a:before{content:"·";color:var(--ink-soft);margin-right:8px;font-weight:400;}
+.stack-grid{grid-template-columns:repeat(auto-fit,minmax(240px,300px));justify-content:center;}
+.stack-shades a{white-space:nowrap;}

@@ -46,7 +46,12 @@
       Object.keys(o).forEach(function (g) { if (!best || o[g].aed < best.aed) best = o[g]; });
       return best;
     }
+    function packText() {
+      var w = prod.weights && prod.weights[state.length];
+      return w ? prod.pack.replace(/\d+g/, w) : prod.pack;
+    }
     function update() {
+      var ps = document.getElementById("packSpec"); if (ps) ps.textContent = packText();
       pdp.querySelectorAll(".gp").forEach(function (em) { em.textContent = fmt(priceFor(em.dataset.group)); });
       if (!state.shade) {
         document.getElementById("price").textContent = "From " + fmt(fromPrice());
@@ -79,9 +84,9 @@
       // snipcart button
       var id = slug + "-" + state.length + "-" + state.group;
       btn.setAttribute("data-item-id", id);
-      btn.setAttribute("data-item-name", prod.name + " " + state.length + '" (' + R.groups[state.group] + ")");
+      btn.setAttribute("data-item-name", prod.name + " " + state.length + '" ' + packText().split(" ")[0] + ' (' + R.groups[state.group] + ")");
       btn.setAttribute("data-item-price", JSON.stringify(p));
-      btn.setAttribute("data-item-description", prod.pack + ". Pre-order, delivery usually 1 to 2 weeks.");
+      btn.setAttribute("data-item-description", packText() + ". Pre-order, delivery usually 1 to 2 weeks.");
       btn.setAttribute("data-item-custom1-value", state.shade);
       btn.setAttribute("data-item-quantity", state.qty);
       btn.setAttribute("data-item-image", photos.length ? location.origin + "/" + photos[0] : location.origin + "/images/logo.png");
@@ -105,6 +110,10 @@
     document.getElementById("qPlus").onclick = function () { setQty(state.qty + 1); };
     qty.addEventListener("change", function () { setQty(parseInt(qty.value, 10)); });
     update();
+    // open a shade straight from a link like genius-weft.html#shade=Chatter
+    var hm = location.hash.match(/shade=([^&]+)/);
+    if (hm) { var want = decodeURIComponent(hm[1]);
+      pdp.querySelectorAll(".swatch").forEach(function (s) { if (s.dataset.shade === want) s.click(); }); }
   }
   paintPrices();
 
