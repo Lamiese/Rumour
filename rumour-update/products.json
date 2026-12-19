@@ -1,0 +1,191 @@
+[
+ {
+  "id": "nanos-20-dark",
+  "price": {
+   "aed": 885,
+   "gbp": 180,
+   "usd": 240
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "nanos-20-mix",
+  "price": {
+   "aed": 920,
+   "gbp": 190,
+   "usd": 250
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "nanos-20-special",
+  "price": {
+   "aed": 1080,
+   "gbp": 220,
+   "usd": 295
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-16-dark",
+  "price": {
+   "aed": 765,
+   "gbp": 155,
+   "usd": 210
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-16-mix",
+  "price": {
+   "aed": 815,
+   "gbp": 165,
+   "usd": 220
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-16-special",
+  "price": {
+   "aed": 865,
+   "gbp": 175,
+   "usd": 235
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-18-dark",
+  "price": {
+   "aed": 815,
+   "gbp": 165,
+   "usd": 220
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-18-mix",
+  "price": {
+   "aed": 865,
+   "gbp": 175,
+   "usd": 235
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-18-special",
+  "price": {
+   "aed": 915,
+   "gbp": 185,
+   "usd": 250
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-20-dark",
+  "price": {
+   "aed": 865,
+   "gbp": 175,
+   "usd": 235
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-20-mix",
+  "price": {
+   "aed": 915,
+   "gbp": 185,
+   "usd": 250
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-20-special",
+  "price": {
+   "aed": 965,
+   "gbp": 195,
+   "usd": 265
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-24-dark",
+  "price": {
+   "aed": 999,
+   "gbp": 205,
+   "usd": 270
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-24-mix",
+  "price": {
+   "aed": 1049,
+   "gbp": 215,
+   "usd": 285
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "genius-weft-24-special",
+  "price": {
+   "aed": 1049,
+   "gbp": 215,
+   "usd": 285
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "injection-tape-20-dark",
+  "price": {
+   "aed": 865,
+   "gbp": 175,
+   "usd": 235
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "injection-tape-20-mix",
+  "price": {
+   "aed": 915,
+   "gbp": 185,
+   "usd": 250
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "injection-tape-20-special",
+  "price": {
+   "aed": 965,
+   "gbp": 195,
+   "usd": 265
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "standard-tapes-20-dark",
+  "price": {
+   "aed": 865,
+   "gbp": 175,
+   "usd": 235
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "standard-tapes-20-mix",
+  "price": {
+   "aed": 915,
+   "gbp": 185,
+   "usd": 250
+  },
+  "url": "/products.json"
+ },
+ {
+  "id": "standard-tapes-20-special",
+  "price": {
+   "aed": 965,
+   "gbp": 195,
+   "usd": 265
+  },
+  "url": "/products.json"
+ }
+]
